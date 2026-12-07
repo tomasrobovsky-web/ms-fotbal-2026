@@ -1,13 +1,13 @@
 {
-  "lastInit": "2026-12-07T13:51:27.659Z",
+  "lastInit": "2026-12-07T13:56:26.161Z",
   "teamsCount": 48,
   "matchesCount": 72,
   "standingsCount": 5,
   "squadsCount": 48,
-  "workerLastTick": "2026-12-07T13:51:27.694Z",
+  "workerLastTick": "2026-12-07T13:56:26.201Z",
   "lastNewsSync": "2026-06-12T23:05:59.324Z",
   "newsCount": 40,
   "workerMode": "QUIET",
-  "lastBackfill": "2026-12-07T13:51:27.693Z",
+  "lastBackfill": "2026-12-07T13:56:26.201Z",
   "detailsCount": 72
 }
